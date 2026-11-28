@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>সব নোট | SP Notes | SP Notes</title>
+<meta name="description" content="আপনার সব নোট এক জায়গায় — খুঁজুন, সাজান, ট্যাগ ও নোটবুক দিয়ে ফিল্টার করুন। নোট শুধু আপনার ব্রাউজারেই থাকে।">
+<meta name="keywords" content="SP Notes, SP Siam Ahmed project, sp siam ahmed, md siam, md siam project, nlith agency, সব নোট, নোট তালিকা, নোট খোঁজা">
+<link rel="canonical" href="https://sp-notes-bd.netlify.app/notes/">
+<meta property="og:title" content="সব নোট | SP Notes | SP Notes">
+<meta property="og:description" content="আপনার সব নোট এক জায়গায় — খুঁজুন, সাজান, ট্যাগ ও নোটবুক দিয়ে ফিল্টার করুন। নোট শুধু আপনার ব্রাউজারেই থাকে।">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sp-notes-bd.netlify.app/notes/">
+<meta property="og:site_name" content="SP Notes">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "সব নোট | SP Notes", "description": "আপনার সব নোট এক জায়গায় — খুঁজুন, সাজান, ট্যাগ ও নোটবুক দিয়ে ফিল্টার করুন। নোট শুধু আপনার ব্রাউজারেই থাকে।", "url": "https://sp-notes-bd.netlify.app/notes/", "isPartOf": {"@type": "WebSite", "name": "SP Notes", "url": "https://sp-notes-bd.netlify.app"}, "about": {"@type": "Person", "name": "SP Siam Ahmed", "jobTitle": "Full Stack Web Developer", "worksFor": {"@type": "Organization", "name": "Nlith Agency"}}}</script>
+<link rel="stylesheet" href="/assets/css/style.css">
+</head><body>
+<header class="topbar"><div class="topbar-in">
+<a class="logo" href="/"><span class="logo-mark">📝</span><span>SP Notes<small>আপনার নোট, আপনার ব্রাউজারেই</small></span></a>
+<nav class="main"><a href="/">হোম</a><a href="/notes/" class="active">সব নোট</a><a href="/notebooks/">নোটবুক</a><a href="/tags/">ট্যাগ</a><a href="/documents/">ডকুমেন্ট</a><a href="/archive/">আর্কাইভ</a><a href="/trash/">ট্র্যাশ</a><a href="/search/">খুঁজুন</a><a href="/guides/">গাইড</a><a href="/about/">আমাদের সম্পর্কে</a></nav>
+<button class="iconbtn" id="darkBtn" type="button" title="ডার্ক/লাইট মোড">🌙</button>
+</div></header>
+<main class="container"><p class="breadcrumb"><a href="/">হোম</a> / সব নোট</p>
+<h1>📒 সব নোট</h1>
+<p>আপনার নিজের নোট আর নমুনা নোট — একসঙ্গে। আপনার নোট শুধু এই ব্রাউজারেই সংরক্ষিত হয়।</p>
+<p><a class="btn" href="/notes/new/">✍️ নতুন নোট লিখুন</a>
+<button class="btn ghost" id="loadSamples" type="button">📥 নমুনা নোট লোড করুন</button>
+<button class="btn ghost" id="hideSamples" type="button">🙈 নমুনা নোট লুকান</button>
+<span id="sampleState" class="meta"></span></p>
+<div class="notice">নমুনা নোটগুলো <span class="badge sample">নমুনা নোট</span> চিহ্ন দিয়ে দেখানো হয়। আপনার নিজের নোট আলাদা — নমুনা লুকালেও আপনার নোট থাকবে।</div>
+<div class="filters"><input id="q" type="search" placeholder="নোট খুঁজুন…"><select id="nbFilter"><option value="">সব নোটবুক</option><option value="study">পড়াশোনা</option><option value="personal">ব্যক্তিগত</option><option value="work">কাজ</option><option value="travel">ভ্রমণ</option><option value="cooking">রান্না</option><option value="ideas">আইডিয়া</option></select><select id="tagFilter"><option value="">সব ট্যাগ</option><option value="porashona">পড়াশোনা</option><option value="porikolpona">পরিকল্পনা</option><option value="talika">তালিকা</option><option value="recipe">রেসিপি</option><option value="bhromon">ভ্রমণ</option><option value="idea">আইডিয়া</option><option value="doinik">দৈনিক</option><option value="guruttopurno">গুরুত্বপূর্ণ</option></select><select id="sortSel"><option value="new">নতুন আগে</option><option value="old">পুরোনো আগে</option><option value="title">শিরোনাম (অ-হ)</option></select></div>
+<p id="noteCount"></p>
+<div id="notesList" data-mode="all" class="grid c2"></div>
+<div data-sample data-slug="hsc-study-plan" data-title="HSC পড়ার পরিকল্পনা" data-notebook="study" data-tags="porashona,porikolpona,guruttopurno" style="display:none">HSC পরীক্ষার আগে পড়া গুছিয়ে নেওয়ার আমার নিজের পরিকল্পনা।
+
+প্রথমে প্রতিটি বিষয়ের সিলেবাস এক পাতায় লিখে নিই। কোন অধ্যায় শেষ হয়েছে, কোনটা বাকি — সবুজ আর লাল চিহ্ন দিয়ে রাখি। এতে এক নজরে বোঝা যায় কোথায় বেশি সময় দিতে হবে।
+
+প্রতিদিনের রুটিন:
+- সকালে ২ ঘণ্টা — কঠিন বিষয় (গণিত/পদার্থবিজ্ঞান)
+- দুপুরে ১ ঘণ্টা — মুখস্থের বিষয় (বাংলা/ইতিহাস)
+- সন্ধ্যায় ২ ঘণ্টা — বোর্ড প্রশ্ন অনুশীলন
+- রাতে ৩০ মিনিট — সারাদিনের নোট রিভিশন
+
+সপ্তাহে একদিন পুরো মডেল টেস্ট দিই, সময় ধরে। ভুলগুলো আলাদা নোটে লিখে রাখি, পরের সপ্তাহে সেই ভুলগুলোই আগে দেখি।
+
+মনে রাখার নিয়ম: একটানা ৫০ মিনিটের বেশি পড়ি না। ১০ মিনিটের বিরতিতে হাঁটি, পানি খাই। ঘুম কমিয়ে পড়া বাড়ানো যায় না — ঘুমই মনে রাখার আসল সময়।</div><div data-sample data-slug="bazar-list-rules" data-title="বাজারের তালিকা বানানোর নিয়ম" data-notebook="personal" data-tags="talika,doinik" style="display:none">বাজারে যাওয়ার আগে তালিকা বানালে সময় আর টাকা — দুটোই বাঁচে।
+
+আমার নিয়ম:
+1. ফ্রিজ আর আলমারি খুলে দেখে নিই কী শেষ হয়েছে
+2. তালিকা ভাগ করি: সবজি, মাছ-মাংস, মুদি, অন্যান্য
+3. প্রতিটি জিনিসের পাশে পরিমাণ লিখি — &quot;আলু ২ কেজি&quot;, &quot;পেঁয়াজ ১ কেজি&quot;
+4. বাজেট লিখে রাখি, যাতে অপ্রয়োজনীয় জিনিস না কিনি
+
+তালিকা ছাড়া বাজারে গেলে যা হয়: দরকারি জিনিস ভুলে যাই, আর অদরকারি জিনিস কিনে ফেলি। সপ্তাহে একবার বড় বাজার, মাঝে একবার ছোট বাজার — এই ছকটা আমার জন্য ভালো কাজ করে।
+
+বাড়ি ফিরে তালিকায় টিক দিই, কী কী কেনা হলো। পরের সপ্তাহের তালিকা বানাতে তখন সুবিধা হয়।</div><div data-sample data-slug="book-summary-tips" data-title="বইয়ের সারাংশ লেখার কৌশল" data-notebook="study" data-tags="porashona,idea" style="display:none">একটা বই পড়ে তার সারাংশ নিজের ভাষায় লিখতে পারলে বইটা সত্যিই বোঝা হয়েছে।
+
+আমার কৌশল:
+- পড়ার সময় গুরুত্বপূর্ণ লাইনগুলো চিহ্ন দিয়ে রাখি, কিন্তু পুরো বইয়ে দাগ দিই না
+- প্রতি অধ্যায় শেষে ৩-৪ লাইনে লিখি: এই অধ্যায়ে মূল কথা কী
+- বই শেষে এক পাতায় লিখি: বইয়ের মূল বক্তব্য, আমার ভালো লেগেছে এমন ৩টি কথা, আমার দ্বিমতের জায়গা
+- বইয়ের চরিত্র বা ধারণাগুলো নিজের জীবনের উদাহরণের সঙ্গে মিলিয়ে লিখি
+
+সারাংশ কখনো বইয়ের লাইন হুবহু কপি করে লেখা উচিত নয়। নিজের ভাষায় লিখলে মাথায় থাকে বেশি দিন। পরে রিভিশনের সময় পুরো বই না পড়ে শুধু সারাংশ পড়লেই চলে।
+
+ভালো সারাংশের মাপ: বই যত বড়ই হোক, সারাংশ এক-দুই পাতার বেশি নয়।</div><div data-sample data-slug="daily-diary" data-title="দৈনিক ডায়েরি" data-notebook="personal" data-tags="doinik" style="display:none">আজকের দিনের ডায়েরি।
+
+সকালে ঘুম থেকে উঠে জানালার পাশে বসে চা খেলাম। বৃষ্টি হচ্ছিল হালকা। বৃষ্টির দিনে পড়তে ভালো লাগে, মন বসে সহজে।
+
+দুপুরে মা ইলিশ মাছ রান্না করলেন। খাওয়ার পর একটু ঘুমিয়ে নিলাম — বিকেলে মাথা ফ্রেশ লাগছিল।
+
+সন্ধ্যায় বন্ধুদের সঙ্গে মাঠে গেলাম। ক্রিকেট খেললাম এক ঘণ্টা। শরীরচর্চা না করলে সারাদিনের পড়া মাথায় জমে থাকে, খেললে হালকা লাগে।
+
+আজ যা শিখলাম: বড় কাজকে ছোট ছোট টুকরো করে করলে ভয় লাগে না। কাল থেকে এই নিয়মে পড়া শুরু করব।
+
+কালকের কাজ:
+- গণিতের তৃতীয় অধ্যায় শেষ করা
+- বইয়ের সারাংশের নোটটা শেষ করা
+- দাদাকে ফোন করা</div><div data-sample data-slug="travel-checklist" data-title="ভ্রমণের চেকলিস্ট" data-notebook="travel" data-tags="bhromon,talika,porikolpona" style="display:none">কক্সবাজার ভ্রমণের চেকলিস্ট — যাওয়ার আগের দিন রাতে তৈরি।
+
+অবশ্যই নিতে হবে:
+- জাতীয় পরিচয়পত্র / জন্ম নিবন্ধন
+- টিকিট (বাস/ট্রেন) আর হোটেল বুকিংয়ের প্রিন্ট
+- টাকা + বিকাশ/নগদে কিছু টাকা
+- ফোনের চার্জার + পাওয়ার ব্যাংক
+- ওষুধ: প্যারাসিটামল, বমির ওষুধ, ব্যান্ডেজ
+
+পোশাক:
+- হালকা জামা ৩ সেট, স্যান্ডেল, টুপি, সানগ্লাস
+- বৃষ্টি হতে পারে — ছাতা বা রেইনকোট
+
+অন্যান্য:
+- পানির বোতল, শুকনো খাবার
+- ক্যামেরা (ইচ্ছা হলে)
+- ছোট ব্যাগে জরুরি জিনিস — বড় ব্যাগ হোটেলে থাকবে
+
+যাওয়ার আগে বাড়ির সবাইকে জানিয়ে যাই, আর ফিরে এসে খরচের হিসাব নোটে লিখে রাখি। পরের ভ্রমণে বাজেট ধরতে সুবিধা হয়।</div><div data-sample data-slug="ranna-recipe-note" data-title="রান্নার রেসিপি নোট" data-notebook="cooking" data-tags="recipe,doinik" style="display:none">ডাল-ভাতের সঙ্গে আলু ভর্তা — সহজ রেসিপি।
+
+উপকরণ:
+- আলু ৪টি (মাঝারি)
+- পেঁয়াজ কুচি ২ টেবিল চামচ
+- কাঁচা মরিচ ২টি
+- সরিষার তেল ১ টেবিল চামচ
+- লবণ স্বাদমতো, ধনেপাতা কুচি
+
+প্রণালি:
+1. আলু সিদ্ধ করে খোসা ছাড়িয়ে নিই
+2. গরম আলু হাত দিয়ে ভালো করে চটকে নিই
+3. পেঁয়াজ, কাঁচা মরিচ, ধনেপাতা আর লবণ মেশাই
+4. ওপরে সরিষার তেল ছিটিয়ে দিই
+
+টিপস: আলু গরম থাকতেই চটকাতে হয়, ঠান্ডা হলে শক্ত হয়ে যায়। ভর্তায় একটু ভাজা শুকনো মরিচ গুঁড়ো দিলে স্বাদ বাড়ে।
+
+এই রেসিপিটা আমার দাদির কাছ থেকে শেখা। দাদি বলতেন, ভালো ভর্তার গোপন কথা — তেল আর লবণের মাপ।</div><div data-sample data-slug="project-ideas" data-title="প্রজেক্টের আইডিয়া" data-notebook="ideas" data-tags="idea,porikolpona" style="display:none">নতুন প্রজেক্টের জন্য আইডিয়ার তালিকা। ভালো আইডিয়া মাথায় এলেই এখানে লিখে রাখি, নাহলে ভুলে যাই।
+
+আইডিয়া ১: পড়ার রুটিন অ্যাপ
+- শিক্ষার্থীরা নিজের রুটিন বানাবে, টাইমার চলবে, পড়া শেষে টিক দেবে
+- কোনো সার্ভার লাগবে না, সব তথ্য ফোনেই থাকবে
+
+আইডিয়া ২: বাজারের দামের ডায়েরি
+- প্রতিদিনের বাজারদর লিখে রাখা যাবে, সপ্তাহের তুলনা দেখা যাবে
+- দাম বাড়লে সতর্কবার্তা — তবে দাম নিজে লিখতে হবে, কোনো লাইভ দাম নয়
+
+আইডিয়া ৩: বাংলা ক্যালেন্ডার উইজেট
+- বাংলা তারিখ, ছুটির দিন, হিজরি তারিখ একসঙ্গে
+
+কোন আইডিয়াটা আগে করব? যেটা ছোট আর শেষ করা যায়, সেটাই আগে। বড় আইডিয়া ছোট ছোট ধাপে ভাগ করে করি।</div><div data-sample data-slug="english-vocabulary" data-title="ইংরেজি শব্দভান্ডার" data-notebook="study" data-tags="porashona,guruttopurno" style="display:none">এই সপ্তাহের নতুন ইংরেজি শব্দ — প্রতিদিন ৫টি করে শিখছি।
+
+1. Diligent (পরিশ্রমী) — She is a diligent student.
+2. Resilient (স্থিতিস্থাপক, ঘুরে দাঁড়াতে পারে এমন) — A resilient person never gives up.
+3. Curious (কৌতূহলী) — Children are naturally curious.
+4. Honest (সৎ) — Always speak honestly.
+5. Patient (ধৈর্যশীল) — Be patient, success takes time.
+
+শেখার নিয়ম:
+- শুধু অর্থ মুখস্থ করি না, একটা করে বাক্য বানাই
+- পরের দিন আগের শব্দগুলো আবার দেখি
+- সপ্তাহ শেষে সব শব্দ দিয়ে ছোট একটা অনুচ্ছেদ লেখার চেষ্টা করি
+
+যে শব্দ ব্যবহার করি না, সেটা মনে থাকে না। তাই নতুন শব্দ দিয়ে বন্ধুদের সঙ্গে কথা বলার চেষ্টা করি।</div></main>
+<footer class="site"><div class="foot-in">
+<div><h4>📝 SP Notes</h4><p>অনলাইন নোট ও ডকুমেন্ট ম্যানেজার — বাংলা ভাষায়, সম্পূর্ণ বিনামূল্যে। আপনার নোট কোনো সার্ভারে যায় না, শুধু আপনার ব্রাউজারেই থাকে।</p></div>
+<div><h4>দ্রুত লিংক</h4><ul>
+<li><a href="/notes/">সব নোট</a></li><li><a href="/notes/new/">নতুন নোট</a></li>
+<li><a href="/notebooks/">নোটবুক</a></li><li><a href="/guides/">গাইড</a></li>
+<li><a href="/faq/">সাধারণ প্রশ্ন</a></li></ul></div>
+<div><h4>তথ্য</h4><ul>
+<li><a href="/about/">আমাদের সম্পর্কে</a></li><li><a href="/privacy/">গোপনীয়তা নীতি</a></li>
+<li><a href="/terms/">ব্যবহারের শর্ত</a></li><li><a href="/contact/">যোগাযোগ</a></li>
+<li><a href="/developer/">ডেভেলপার</a></li></ul></div>
+</div>
+<p class="copy">Project by <a href="https://nlith-agency.netlify.app/">Nlith Agency</a> · Developer: SP Siam Ahmed, CEO Nlith Agency<br>
+© ২০২৬ SP Notes — আপনার নোট আপনার ব্রাউজারেই থাকে, কোনো ক্লাউড ব্যাকআপ নেই।</p></footer>
+<script src="/assets/js/app.js"></script>
+</body></html>
